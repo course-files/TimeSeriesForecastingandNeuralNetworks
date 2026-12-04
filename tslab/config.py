@@ -14,8 +14,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = PROJECT_ROOT / "data"
 OUTPUT_DIR = PROJECT_ROOT / "outputs"
 
-TARGET_TICKER = "GOOGL"
-# TARGET_TICKER = "NVDA"
+TARGET_TICKER = "MU"   # Micron Technology (our group's stock)
 
 # ---------------------------------------------------------------------------
 # Predictors that are NOT the stock itself. Each one is a different market that
@@ -37,7 +36,7 @@ TARGET_TICKER = "GOOGL"
 # ---------------------------------------------------------------------------
 PREDICTOR_TICKERS = {
     "SP500": "^GSPC",
-    "TECH": "XLK",
+    "TECH": "SOXX",
     "VIX": "^VIX",
     "US10Y": "^TNX",
     "USD": "DX-Y.NYB",
@@ -49,7 +48,7 @@ PREDICTOR_TICKERS = {
 # numbers. END is exclusive (Yahoo Finance convention), so the last trading
 # day in the snapshot is specified.
 SNAPSHOT_START = "2015-01-01"
-SNAPSHOT_END = "2026-11-10"
+SNAPSHOT_END = "2026-12-03"   # exclusive: last trading day in the snapshot is 2 December 2026
 
 # Predictors are forward filled for at most this many days. This covers days
 # when one market was open and another was closed (public holidays).
